@@ -1,13 +1,9 @@
 const urlInput = document.getElementById("url");
-const enabledInput = document.getElementById("enabled");
 const status = document.getElementById("status");
 
-browser.storage.local
-  .get({ searxngUrl: "", enabled: true })
-  .then(({ searxngUrl, enabled }) => {
-    urlInput.value = searxngUrl;
-    enabledInput.checked = enabled;
-  });
+browser.storage.local.get({ searxngUrl: "" }).then(({ searxngUrl }) => {
+  urlInput.value = searxngUrl;
+});
 
 document.getElementById("save").addEventListener("click", async () => {
   const raw = urlInput.value.trim();
@@ -26,11 +22,11 @@ document.getElementById("save").addEventListener("click", async () => {
       return;
     }
   }
-  await browser.storage.local.set({
-    searxngUrl: raw,
-    enabled: enabledInput.checked
-  });
+  await browser.storage.local.set({ searxngUrl: raw });
   status.textContent = "Saved ✓";
   status.className = "ok";
-  setTimeout(() => (status.textContent = ""), 2000);
+  setTimeout(() => {
+    status.textContent = "";
+    status.className = "";
+  }, 2000);
 });

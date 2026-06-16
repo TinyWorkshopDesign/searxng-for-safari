@@ -39,6 +39,8 @@
 		815184042FDBCEE4005BA95B /* images in Resources */ = {isa = PBXBuildFile; fileRef = 815183FA2FDBCEE4005BA95B /* images */; };
 		815184052FDBCEE4005BA95B /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 815183FB2FDBCEE4005BA95B /* popup.html */; };
 		815184062FDBCEE4005BA95B /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 815183FC2FDBCEE4005BA95B /* manifest.json */; };
+		BAD90000000000000000F002 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = BAD90000000000000000F001 /* background.js */; };
+		BAD90000000000000000F003 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = BAD90000000000000000F001 /* background.js */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -110,6 +112,7 @@
 		815183FA2FDBCEE4005BA95B /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = Resources/images; sourceTree = "<group>"; };
 		815183FB2FDBCEE4005BA95B /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = Resources/popup.html; sourceTree = "<group>"; };
 		815183FC2FDBCEE4005BA95B /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		BAD90000000000000000F001 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -244,6 +247,7 @@
 				815183FA2FDBCEE4005BA95B /* images */,
 				815183FB2FDBCEE4005BA95B /* popup.html */,
 				815183FC2FDBCEE4005BA95B /* manifest.json */,
+				BAD90000000000000000F001 /* background.js */,
 			);
 			name = Resources;
 			path = "Shared (Extension)";
@@ -415,6 +419,7 @@
 				815184062FDBCEE4005BA95B /* manifest.json in Resources */,
 				815184022FDBCEE4005BA95B /* redirect.js in Resources */,
 				815184032FDBCEE4005BA95B /* popup.js in Resources */,
+				BAD90000000000000000F002 /* background.js in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -427,6 +432,7 @@
 				815184012FDBCEE4005BA95B /* manifest.json in Resources */,
 				815183FD2FDBCEE4005BA95B /* redirect.js in Resources */,
 				815183FE2FDBCEE4005BA95B /* popup.js in Resources */,
+				BAD90000000000000000F003 /* background.js in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
