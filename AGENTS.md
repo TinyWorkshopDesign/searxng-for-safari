@@ -110,7 +110,7 @@ ditto "build/Build/Products/Release/SearXNG for Safari.app" "/Applications/SearX
 
 - Code, UI strings, commit messages, README: **English**. Conversation with the user: **Italian**.
 - Keep the extension minimal — no analytics, no external requests, no frameworks. Plain JS/HTML/CSS only.
-- License: MIT. Repo: https://github.com/TinyWorkshopDesign/searxng-for-safari (GitHub account `TinyWorkshopDesign`).
+- License: MITNC-1.0. Repo: https://github.com/TinyWorkshopDesign/searxng-for-safari (GitHub account `TinyWorkshopDesign`).
 - `build/` directories and `.claude/` are gitignored; don't commit build products.
 
 ## Testing a change
